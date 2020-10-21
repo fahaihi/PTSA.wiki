@@ -1,6 +1,6 @@
 ![](https://github.com/fahaihi/PTSA/blob/master/ptsa.PNG)
 
-**# A parallel algorithm for computing text similarity with low time and storage overhead**
+# **A parallel algorithm for computing text similarity with low time and storage overhead**
 
 Text similarity calculation has a wide range of applications of text editing, personalized recommendation,
 biological information processing and other fields. There are many limitations on text similarity algorithms through
